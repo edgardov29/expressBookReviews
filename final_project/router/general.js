@@ -35,7 +35,7 @@ public_users.post("/register", (req, res) => {
 
 // Get all books
 public_users.get('/', function (req, res) {
-    return res.status(200).json(books);
+    res.send(JSON.stringify(books, null, 4));
 });
 
 // Get book by ISBN
